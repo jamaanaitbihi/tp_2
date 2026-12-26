@@ -1,3 +1,3 @@
-# TP_2
+# DOUAR·BUS
 
 Projet HTML/CSS synchronisé depuis **QuickLab2.0 (M104 · CMC Guelmim — OFPPT)**.

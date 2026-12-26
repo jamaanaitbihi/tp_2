@@ -1,16 +1,11 @@
-{
- margin: 0;
- padding: 0;
- font-family: Arial, sans-serif;
-}
-body { padding: 25px; }
-
-* {
- font-size: 12px;
- color: red;
+[title] {
+ color: blue;
 }
 
-h1 {
- font-size: 24px;
- color: #0b6fbf;
+[type="text"] {
+ border: 3px solid black;
+}
+
+[class~="important"] {
+ font-weight: bold;
 }
